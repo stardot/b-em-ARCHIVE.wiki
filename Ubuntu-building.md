@@ -1,1 +1,1 @@
-sudo apt-get install build-essential checkinstall liballegro4.2-dev
+sudo apt-get install build-essential checkinstall liballegro4.2-dev libalut-dev
